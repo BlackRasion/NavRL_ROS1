@@ -1,0 +1,34 @@
+# ROS build folders
+devel/
+build/
+install/
+.catkin_workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# OS and Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+logs/
+*.log
+temp/
+
+# Compiled C++
+*.o
+*.so
+*.a
+bin/
+
+# Specific large files or unnecessary data (if any)
+# /src/ros1/uav_simulator/models/... # If you have very large models
